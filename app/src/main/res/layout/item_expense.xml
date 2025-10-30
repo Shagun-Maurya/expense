@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_margin="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <RelativeLayout android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/tvDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvUser" android:layout_below="@id/tvDescription" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvDate" android:layout_alignParentEnd="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_alignParentRight="true" />
+        <TextView android:id="@+id/tvAmount"
+            android:layout_alignParentRight="true"
+            android:layout_below="@id/tvDate" android:layout_alignParentEnd="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp"/>
+        <ImageButton android:id="@+id/btnMore" android:src="@android:drawable/ic_menu_more" android:layout_alignParentRight="true" android:layout_marginTop="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="40dp" android:layout_height="40dp"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
